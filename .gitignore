@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.bin
+*.elf
+*.map
+*.zip
+*.bak
+*.log
+*.csv
+CPR_test_*.txt
+wflc_v2_replay.json
+results/
+build/
+.env
+.env.*
